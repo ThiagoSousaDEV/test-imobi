@@ -1,0 +1,1 @@
+{"dependencies":{"pg":"^8.16.3"},"description":"Sistema de gestão imobiliária Naiara Maison para Netlify (frontend + Netlify Functions + Postgres)","engines":{"node":">=20"},"name":"naiara-maison-netlify","private":true,"scripts":{"check":"node --check public/app.js && node --check netlify/functions/api.mjs","dev":"netlify dev"},"type":"module","version":"1.0.0"}
